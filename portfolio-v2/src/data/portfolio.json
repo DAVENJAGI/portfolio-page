@@ -1,0 +1,315 @@
+{
+  "profile": {
+    "name": "David Njagi",
+    "headline": "Software & Embedded Systems Engineer",
+    "email": "njagidave39@gmail.com",
+    "tagline": "I build software and hardware systems.",
+    "openToWork": true,
+    "links": [
+      {
+        "kind": "github",
+        "label": "GitHub",
+        "url": "https://github.com/DAVENJAGI"
+      },
+      {
+        "kind": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/davenjagi"
+      },
+      {
+        "kind": "email",
+        "label": "Email",
+        "url": "mailto:njagidave39@gmail.com"
+      }
+    ],
+    "about": [
+      "Hello. I am David Kimanthi Njagi. I am greatly fascinated by how basic technological concepts can be applied to real world problems to bring about change and make the day to day life easier.",
+      "I hold a <b>Bachelors of Technology in Computer and Electronic Systems Engineering</b> from Mount Kenya University's School of Engineering and the Built Environment among other technology related certifications. This puts me at the Goldilocks zone in tech by aiding me be able to work with both hardware and the software systems.",
+      "I am a lover of well written, documented and designed codebases, I mean, who isn't? I like to undertake various challenge, be it hardware or software based ones, and try to build systems that really tickle and push my brain to the limit.",
+      "Currently, I’ve been building a one stop shop for assets, be it prediction markets, stocks, auctions, commodity trading and crypto exchange. The motivation behind it? Trying to create a one stop shop for all assets mostly for an African demographic."
+    ],
+    "location": "Kenya",
+    "photo": "images/me.jpeg",
+    "photoAlt": "Portrait of Dave",
+    "resume": "",
+    "contactText": "Always happy to talk about Frontend, Backend roles and Hardware systems. My inbox is open."
+  },
+  "experience": {
+    "work": [
+      {
+        "role": "Freelance Transcriber & Reviewer",
+        "org": "Verbit",
+        "type": "Freelance",
+        "period": "2022 – Present", 
+        "desc": "Transcribe and review audio content for clients, ensuring high accuracy and adherence to specific style guides. As a reviewer, perform quality assurance on transcripts, verify terminology, and ensure final deliverables meet client standards before submission.",
+        "skills": [
+          "Audio Transcription",
+          "Quality Assurance",
+          "Proofreading",
+          "Attention to Detail",
+          "Medical Transcription",
+          "Legal Transcription",
+          "Time Management",
+          "Client Communication"
+        ]
+      },
+      {
+        "role": "Attachee",
+        "org": "Kenya Power and Lighting Company",
+        "type": "Industrial Attachment",
+        "period": "May 2025 – August 2025",
+        "desc": "Worked within the GIS division for North Eastern region supporting geospatial data management for the electricity distribution network. Assisted with the mapping of distribution assets, updating and validating spatial datasets, and supporting field data workflows used by engineering teams.",
+        "skills": [
+          "GIS",
+          "ARCGis",
+          "Geospatial Data",
+          "Data Management",
+          "Data Quality Control",
+          "Asset Mapping",
+          "Excel",
+          "Technical Documentation",
+          "Electrical Distribution Networks"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "role": "B.Tech, Computer and Electronic Systems",
+        "org": "Mount Kenya University School of Engineering Energy & Built Environ",
+        "type": "Degree",
+        "period": "Sept 2019 – Aug 2026",
+        "desc": "Coursework in embedded systems and engineering principles, with projects bridging hardware, machine learning, and softwares",
+        "skills": [
+          "Computer Engineering",
+          "Embedded Systems",
+          "Digital Electronics",
+          "Analog Electronics",
+          "Microcontroller Programming",
+          "Computer Architecture",
+          "Computer Networks",
+          "C/C++ Programming",
+          "Python Programming",
+          "Software Engineering",
+          "Signal Processing",
+          "Control Systems",
+          "Machine Learning",
+          "Internet of Things (IoT)",
+          "Hardware-Software Integration",
+          "Systems Design",
+          "Hardware diagnosis and Repair"
+          ]
+      },
+      {
+        "role": "Software Engineering Fellow – Backend Specialization",
+        "org": "ALX Africa",
+        "type": "Professional Fellowship",
+        "period": "Feb 2023 – March 2024",
+        "desc": "Completed an intensive software engineering fellowship focused on full cycle software development, with specialization in backend engineering. Acquired practical experience in designing and developing backend applications, building RESTful APIs, database architecture, server-side programming, and software testing. Gained hands-on experience in Linux administration, server management, deployment, infrastructure monitoring, and application troubleshooting. Applied software engineering principles through practical projects, collaborative development, version control, and structured problem-solving. Earned an ALX software engineering certification upon completion.",
+        "skills": [
+          "Backend Development",
+          "Python",
+          "C Programming",
+          "JavaScript",
+          "SQL",
+          "PostgreSQL",
+          "REST API Development",
+          "Server Management",
+          "Infrastructure Monitoring",
+          "Database Design",
+          "Git & GitHub",
+          "Software Testing",
+          "Debugging",
+          "Containerization",
+          "System Administration",
+          "Application Deployment",
+          "Bash Scripting",
+          "Data Structures & Algorithms",
+          "Object-Oriented Programming",
+          "Collaborative Software Development"
+        ]
+      },
+      {
+        "role": "Precision Medicine AI & Machine Learning Fellow",
+        "org": "Stanford Data Ocean",
+        "type": "Professional Training Programme",
+        "period": "August 2024",
+        "desc": "Completed specialized training focused on the application of artificial intelligence and machine learning in precision medicine. Developed an understanding of core AI and ML principles, including their application to healthcare research, clinical decision support, and personalized treatment approaches. Gained exposure to clinical data management, processing, and analysis, with emphasis on working with healthcare datasets and understanding their structure, quality, and privacy considerations. Explored cloud computing concepts and their role in storing, processing, and analyzing clinical data at scale. Built foundational knowledge of how computational methods and cloud-based infrastructure can support data-driven healthcare research and precision medicine.",
+        "skills": [
+          "Artificial Intelligence",
+          "Machine Learning",
+          "Precision Medicine",
+          "Clinical Data Management",
+          "Clinical Data Analysis",
+          "Healthcare Data Processing",
+          "Healthcare Informatics",
+          "Cloud Computing",
+          "Cloud-Based Data Processing",
+          "Data Science",
+          "Healthcare Analytics",
+          "Medical Data Interpretation",
+          "Data Privacy",
+          "Computational Healthcare"
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "role": "Full-Stack Developer",
+      "org": "Independent project",
+      "type": "Self-directed",
+      "period": "2026 – Present",
+      "desc": "Designing and developing a multi asset trading platform integrating prediction markets, stocks, cryptocurrency and auction based marketplaces. Responsible for building backend services, order management, matching engine systems, portfolio management, transaction ledger and real time data delivery. Developing asynchronous background processing, market data aggregation, leaderboard systems, and multilingual interface. Main emphasis is financial data integrity, transaction consistency, and reliable handling of time-sensitive operations.",
+      "skills": [
+        "React",
+        "FastAPI",
+        "Python",
+        "PostgreSQL",
+        "WebSockets",
+        "Redis",
+        "Background jobs",
+        "REST APIs",
+        "Financial Systems Design",
+        "Order Book Architecture",
+        "Asynchronous Processing"
+      ]
+    },
+    {
+      "role": "Embedded AI Developer",
+      "org": "Academic Final-Year Project",
+      "type": "Academic Research",
+      "period": "August 2025 - Jan 2026",
+      "desc": "Designed and developed an off-grid standalone weather forecasting system intended for communities with limited or no internet connectivity. Developed and trained a Random Forest machine learning model using historical weather data from Open-Meteo to generate localized weather predictions. Integrated the forecasting model with an embedded hardware platform featuring environmental sensors and a real-time display. Evaluated model accuracy, system response times, and power consumption to assess the feasibility of reliable offline weather forecasting.",
+      "skills": [
+        "Python",
+        "scikit-learn",
+        "Random Forest",
+        "Arduino",
+        "Embedded Systems",
+        "Machine Learning",
+        "IoT",
+        "Environmental Sensing",
+        "Model Evaluation"
+      ]
+    },
+    {
+      "role": "Full-Stack Mobile Developer",
+      "org": "Chronicare",
+      "type": "Software Engineering Project",
+      "period": "Jan 2025 - Dec 2025",
+      "desc": "Designed and developed a mobile-based chronic disease management platform with a doctor dashboard to support remote patient monitoring and care management. Implemented health data integration workflows to collect patient vitals from connected wearable devices through Google Health integrations, smart blood pressure monitors, and connected weighing scales. Developed backend services for securely transmitting, storing, and managing patient health records, enabling doctors to monitor vital trends, review patient readings, and manage chronic care remotely. Focused on interoperability, reliable health data synchronization, and improving visibility into patients' health between clinical visits.",
+      "skills": [
+        "React Native",
+        "React",
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "REST APIs",
+        "Redis",
+        "Health Data Integration",
+        "Google Health APIs",
+        "Wearable Device Integration",
+        "Mobile Development",
+        "Dashboard Development",
+        "Remote Patient Monitoring"
+      ]
+    },
+    {
+      "role": "Embedded Systems & Computer Vision Developer",
+      "org": "Academic Project",
+      "type": "Engineering Research",
+      "period": "Aug 2024 - Dec 2024",
+      "desc": "Designed and developed an integrated radar inspired predator detection and deterrence system for large-scale aquaculture environments. Combined sensors and camera-based monitoring and acoustics to detect and identify potential predators around aquaculture facilities. Worked on sensor integration, signal processing, visual detection, and automated deterrence mechanisms to support real time predator identification and response. Focused on developing a scalable monitoring solution to improve aquaculture security, reduce predator related losses, and minimize reliance on continuous manual surveillance.",
+      "skills": [
+        "Python",
+        "Computer Vision",
+        "OpenCV",
+        "Acoustic Signal Processing",
+        "Image Processing",
+        "Embedded Systems",
+        "Sensor Integration",
+        "Arduino",
+        "Real-Time Monitoring",
+        "Automated Control Systems"
+      ]
+    }
+  ],
+  "skills": {
+    "Frontend": [
+      "React",
+      "React Native",
+      "Vanilla JavaScript",
+      "Chart.js",
+      "Responsive Design"
+    ],
+    "Backend": [
+      "Python",
+      "FastAPI",
+      "Pydantic",
+      "SQLAlchemy",
+      "PostgreSQL",
+      "Third-Party API integration",
+      "Redis",
+      "JWT Authentication",
+      "WebSockets",
+      "REST APIs",
+      "Background Jobs",
+      "Linux",
+      "Docker",
+      "Authorization Workflows",
+      "Wearable Device APIs"
+    ],
+    "Embedded & ML": [
+      "Microcontrollers",
+      "C / C++",
+      "GPIO",
+      "I2C",
+      "UART",
+      "Sensors",
+      "Actuators",
+      "Hardware libraries",
+      "Serial Ports",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "Random Forest",
+      "OpenCV",
+      "Computer Vision"
+    ],
+    "Tools": [
+      "Git & GitHub",
+      "Linux",
+      "Vercel",
+      "Render",
+      "VPS Administration"
+    ],
+    "Infrastructure & Monitoring": [
+      "NGINX",
+      "HAProxy",
+      "Load Balancing (round robin)",
+      "Datadog",
+      "Server Monitoring",
+      "UFW Firewall",
+      "Linux Server Administration"
+    ]
+  },
+  "certifications": [
+    {
+      "title": "Software Engineering, Backend Specialization",
+      "issuer": "ALX Africa & Holberton University",
+      "year": "2024",
+      "url": "",
+      "desc": "Intensive full-cycle software engineering programme covering backend development, DevOps, and frontend, with specialization in backend engineering."
+    },
+    {
+      "title": "Precision Medicine AI & Machine Learning",
+      "issuer": "Stanford Data Ocean",
+      "year": "August 2024",
+      "url": "",
+      "desc": "Training in AI/ML for precision medicine: clinical data management, healthcare analytics, cloud-based data processing, and data privacy."
+    }
+  ],
+  "activity": {
+    "source": "sample"
+  }
+}
