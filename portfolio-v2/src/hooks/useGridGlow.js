@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-export const CELL = 40; S
+export const CELL = 40;
 
 // LIGHTS GRID NEWAR NEAR THE POINTER.
 export function useGridGlow(canvasRef) {
