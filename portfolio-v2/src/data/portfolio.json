@@ -156,10 +156,11 @@
   "projects": [
     {
       "role": "Full-Stack Developer",
-      "org": "Independent project",
-      "type": "Self-directed",
+      "org": "Olympus",
+      "type": "Self-directed project",
       "period": "2026 – Present",
       "desc": "Designing and developing a multi asset trading platform integrating prediction markets, stocks, cryptocurrency and auction based marketplaces. Responsible for building backend services, order management, matching engine systems, portfolio management, transaction ledger and real time data delivery. Developing asynchronous background processing, market data aggregation, leaderboard systems, and multilingual interface. Main emphasis is financial data integrity, transaction consistency, and reliable handling of time-sensitive operations.",
+      "url": "https://project-oyjn0.vercel.app/",
       "skills": [
         "React",
         "FastAPI",
@@ -177,7 +178,7 @@
     {
       "role": "Embedded AI Developer",
       "org": "Academic Final-Year Project",
-      "type": "Academic Research",
+      "type": "Academic Research Project",
       "period": "August 2025 - Jan 2026",
       "desc": "Designed and developed an off-grid standalone weather forecasting system intended for communities with limited or no internet connectivity. Developed and trained a Random Forest machine learning model using historical weather data from Open-Meteo to generate localized weather predictions. Integrated the forecasting model with an embedded hardware platform featuring environmental sensors and a real-time display. Evaluated model accuracy, system response times, and power consumption to assess the feasibility of reliable offline weather forecasting.",
       "skills": [
@@ -195,9 +196,10 @@
     {
       "role": "Full-Stack Mobile Developer",
       "org": "Chronicare",
-      "type": "Software Engineering Project",
+      "type": "Pesronal Software Engineering Project",
       "period": "Jan 2025 - Dec 2025",
       "desc": "Designed and developed a mobile-based chronic disease management platform with a doctor dashboard to support remote patient monitoring and care management. Implemented health data integration workflows to collect patient vitals from connected wearable devices through Google Health integrations, smart blood pressure monitors, and connected weighing scales. Developed backend services for securely transmitting, storing, and managing patient health records, enabling doctors to monitor vital trends, review patient readings, and manage chronic care remotely. Focused on interoperability, reliable health data synchronization, and improving visibility into patients' health between clinical visits.",
+      "url": "https://chroniccare.netlify.app/",
       "skills": [
         "React Native",
         "React",
@@ -217,9 +219,10 @@
     {
       "role": "Embedded Systems & Computer Vision Developer",
       "org": "Academic Project",
-      "type": "Engineering Research",
+      "type": "Internal Attachment Engineering Research",
       "period": "Aug 2024 - Dec 2024",
       "desc": "Designed and developed an integrated radar inspired predator detection and deterrence system for large-scale aquaculture environments. Combined sensors and camera-based monitoring and acoustics to detect and identify potential predators around aquaculture facilities. Worked on sensor integration, signal processing, visual detection, and automated deterrence mechanisms to support real time predator identification and response. Focused on developing a scalable monitoring solution to improve aquaculture security, reduce predator related losses, and minimize reliance on continuous manual surveillance.",
+      "url": "",
       "skills": [
         "Python",
         "Computer Vision",
